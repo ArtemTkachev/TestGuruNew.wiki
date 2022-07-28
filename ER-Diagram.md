@@ -1,0 +1,1 @@
+Welcome to the TestGuruNew wiki!![TestGuru Diagram drawio(2)(1)(1)(1)(2)](https://user-images.githubusercontent.com/32163537/181511966-002393b1-7915-4dc8-b34d-824eede2865c.svg)
